@@ -31,6 +31,8 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Sun Hui","alternateName":"孙辉","url":"https://huisun.top/","image":"https://huisun.top/images/sh_profile.jpeg","jobTitle":"LLM Researcher","worksFor":{"@type":"Organization","name":"Shopee"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Nankai University"},"sameAs":["https://scholar.google.com/citations?user=YcDCx94AAAAJ","https://orcid.org/0000-0003-0290-142X","https://github.com/fahaihi","https://www.linkedin.com/in/huisun197"]}
   </script>
+  <!-- GoatCounter: visit counter shown in the footer (count.js self-hosted as gc.js, shared with /Resource/) -->
+  <script data-goatcounter="https://huisun.goatcounter.com/count" async src="gc.js"></script>
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-SWFCX99KQZ"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SWFCX99KQZ');</script>
@@ -695,7 +697,7 @@
       </ul>
     </section>
 
-    <footer><span class="i-en">© 2026 Sun Hui · Last updated Nov 2026</span><span class="i-zh">© 2026 孙辉 · 最后更新于 2026 年 11 月</span></footer>
+    <footer><span class="i-en">© 2026 Sun Hui · Last updated Nov 2026</span><span class="i-zh">© 2026 孙辉 · 最后更新于 2026 年 11 月</span><span id="views" hidden> · <span class="i-en">Visits</span><span class="i-zh">访问量</span> <span data-n></span></span></footer>
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Framework figure" hidden><button class="lb-close" type="button" aria-label="Close">&times;</button><img alt="Framework figure"></div>
   </main>
 </div>
@@ -794,6 +796,12 @@
   var nav=document.querySelector('.topnav nav');
   function navMore(){nav.classList.toggle('more',nav.scrollLeft+nav.clientWidth<nav.scrollWidth-4)}
   nav.addEventListener('scroll',navMore,{passive:true});window.addEventListener('resize',navMore);navMore();
+  // Visit count from GoatCounter; stays hidden if the request fails
+  var views=document.getElementById('views');
+  fetch('https://huisun.goatcounter.com/counter/'+encodeURIComponent('/')+'.json')
+    .then(function(r){return r.ok?r.json():null})
+    .then(function(d){if(!d||!d.count)return;views.querySelector('[data-n]').textContent=d.count;views.hidden=false})
+    .catch(function(){});
   apply();
 })();
 </script>
