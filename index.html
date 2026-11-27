@@ -8,41 +8,56 @@
   <meta property="og:title" content="Sun Hui (孙辉)">
   <meta property="og:description" content="LLM Researcher at Shopee. Ph.D., Nankai University. Research: Code LLMs & Agents, AI4Compression, HPC.">
   <meta property="og:url" content="https://huisun.top/">
-  <meta property="og:image" content="https://huisun.top/images/sh_profile.jpeg">
+  <meta property="og:image" content="https://huisun.top/images/og-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="profile">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sun Hui (孙辉)">
+  <meta name="twitter:description" content="LLM Researcher at Shopee. Ph.D., Nankai University. Research: Code LLMs & Agents, AI4Compression, HPC.">
+  <meta name="twitter:image" content="https://huisun.top/images/og-card.jpg">
+  <link rel="canonical" href="https://huisun.top/">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)">
   <meta name="google-site-verification" content="b_BbOIt7d513ZXYDw-YRMicO6O5tthYiouqWDdWjGTU">
   <meta name="msvalidate.01" content="B5AA590E7B9C03956A6F7DEC0F776211">
+  <meta name="baidu-site-verification" content="code-ZxFK3f4pfb">
   <link rel="icon" type="image/x-icon" href="images/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="manifest" href="images/site.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Sun Hui","alternateName":"孙辉","url":"https://huisun.top/","image":"https://huisun.top/images/sh_profile.jpeg","jobTitle":"LLM Researcher","worksFor":{"@type":"Organization","name":"Shopee"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Nankai University"},"sameAs":["https://scholar.google.com/citations?user=YcDCx94AAAAJ","https://orcid.org/0000-0003-0290-142X","https://github.com/fahaihi","https://www.linkedin.com/in/huisun197"]}
+  </script>
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-SWFCX99KQZ"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SWFCX99KQZ');</script>
   <script>(function(){var l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('lang')}catch(e){}if(l==='zh'){document.documentElement.dataset.lang='zh';document.documentElement.lang='zh-CN'}})();</script>
   <style>
+    @font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/inter-latin.woff2) format('woff2')}
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 500;font-display:swap;src:url(fonts/jetbrains-mono-latin.woff2) format('woff2')}
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
     html[data-lang="en"] .i-zh,html[data-lang="zh"] .i-en{display:none!important}
     :root{
       --bg:#ffffff;--card:#ffffff;--chip:#f3f4f6;
-      --text:#1f2937;--muted:#4b5563;--hint:#9ca3af;
+      --text:#1f2937;--muted:#4b5563;--hint:#6b7280;
       --rule:#e5e7eb;--rule-soft:#f0f1f3;
       --accent:#1e40af;--accent-soft:#eff4ff;--oral:#c2410c;--thumb-dim:none;
       --sans:'Inter',-apple-system,'PingFang SC','Microsoft YaHei',system-ui,sans-serif;
       --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+      --page-w:clamp(1280px,75vw,1480px);
     }
     @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){
       --bg:#111214;--card:#17181b;--chip:#23252a;
-      --text:#e5e7eb;--muted:#a1a7b3;--hint:#6b7280;
+      --text:#e5e7eb;--muted:#a1a7b3;--hint:#8b93a1;
       --rule:#2a2c31;--rule-soft:#202226;
       --accent:#8fb0ff;--accent-soft:#1b2440;--oral:#fb923c;--thumb-dim:brightness(.86);
     }}
     :root[data-theme="dark"]{
       --bg:#111214;--card:#17181b;--chip:#23252a;
-      --text:#e5e7eb;--muted:#a1a7b3;--hint:#6b7280;
+      --text:#e5e7eb;--muted:#a1a7b3;--hint:#8b93a1;
       --rule:#2a2c31;--rule-soft:#202226;
       --accent:#8fb0ff;--accent-soft:#1b2440;--oral:#fb923c;--thumb-dim:brightness(.86);
     }
@@ -52,7 +67,7 @@
 
     /* top nav */
     .topnav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
-    .topnav .in{max-width:1280px;margin:0 auto;padding:0 32px;height:52px;display:flex;align-items:center;gap:36px}
+    .topnav .in{max-width:var(--page-w);margin:0 auto;padding:0 32px;height:52px;display:flex;align-items:center;gap:36px}
     .brand{font-weight:600;font-size:15px;white-space:nowrap}
     .lang{margin-left:auto;flex-shrink:0;font:500 13px/1 var(--sans);padding:6px 12px;border-radius:99px;border:1px solid var(--rule);background:var(--card);color:var(--text);cursor:pointer;transition:border-color .15s,color .15s}
     .lang:hover{border-color:var(--accent);color:var(--accent)}
@@ -63,7 +78,7 @@
     .topnav nav a{position:relative}
     .topnav nav a.on::after{content:"";position:absolute;left:0;right:0;bottom:-17px;height:2px;border-radius:2px;background:var(--accent)}
 
-    .layout{max-width:1280px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:180px 1fr;gap:48px}
+    .layout{max-width:var(--page-w);margin:0 auto;padding:0 32px;display:grid;grid-template-columns:180px 1fr;gap:48px}
 
     /* sidebar */
     aside{position:sticky;top:52px;align-self:start;padding:40px 0}
@@ -85,7 +100,9 @@
     h3{font-size:15px;font-weight:600;margin:20px 0 6px}
     .bio{color:var(--muted)}
     .bio b{color:var(--text);font-weight:600}
-    .bio a{color:var(--accent);border-bottom:1px solid currentColor}
+    .bio a,.news a{color:var(--accent);border-bottom:1px solid currentColor}
+    .talk-t a{color:var(--accent)}
+    .talk-t a:hover{border-bottom:1px solid currentColor}
     .bio .works{color:var(--hint);font-size:.94em;font-weight:400}
     .bio .works a{white-space:nowrap}
 
@@ -180,6 +197,25 @@
       .side-links li{margin-top:0}
       main{padding-top:28px}
       .p-foot{flex-direction:column;align-items:flex-start;gap:8px}
+      .topnav nav.more{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent)}
+    }
+    .lb-close{position:absolute;top:16px;right:16px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:24px;line-height:1;cursor:pointer}
+    .lb-close:hover,.lb-close:focus-visible{background:rgba(255,255,255,.28)}
+    @media(prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      *,*::before,*::after{animation:none!important;transition:none!important}
+      .p-thumb:hover img{transform:none}
+    }
+    @media print{
+      .topnav,.lang,.filters,.meta,#empty,.lightbox,.p-thumb{display:none!important}
+      h2{break-after:avoid}
+      body{background:#fff;color:#000}
+      .layout{display:block;max-width:none;padding:0}
+      aside{position:static;padding:0 0 12px}
+      .news-scroll{max-height:none!important;overflow:visible;-webkit-mask-image:none;mask-image:none}
+      #papers .paper[hidden]{display:block!important}
+      .paper.has-thumb{display:block}
+      .paper,.talk,.news li{break-inside:avoid}
     }
   </style>
 </head>
@@ -195,6 +231,7 @@
       <a href="#talks"><span class="i-en">Talks</span><span class="i-zh">报告</span></a>
       <a href="#service"><span class="i-en">Service</span><span class="i-zh">学术服务</span></a>
       <a href="#honors"><span class="i-en">Honors</span><span class="i-zh">荣誉</span></a>
+      <a href="/Resource/"><span class="i-en">Resources</span><span class="i-zh">资源</span></a>
     </nav>
     <button class="lang" id="lang-btn" type="button" aria-label="Switch language"><span class="i-en">中文</span><span class="i-zh">EN</span></button>
   </div>
@@ -204,7 +241,7 @@
 
   <!-- ── Sidebar ── -->
   <aside>
-    <img class="avatar" src="images/sh_profile.jpeg" alt="Portrait of Sun Hui">
+    <img class="avatar" src="images/sh_profile.webp" width="140" height="140" alt="Portrait of Sun Hui" fetchpriority="high">
     <div class="side-name"><span class="i-en">Dr. Sun Hui</span><span class="i-zh">孙辉 博士</span></div>
     <div class="side-aff"><span class="i-en">LLM Researcher, Shopee</span><span class="i-zh">Shopee 大模型研究员</span><br><span class="side-loc"><span class="i-en">Beijing, China</span><span class="i-zh">中国 · 北京</span></span></div>
     <ul class="side-links">
@@ -222,14 +259,14 @@
     <section id="about">
       <h2><span class="i-en">Biography</span><span class="i-zh">个人简介</span></h2>
       <p class="bio i-en">
-        I am an LLM Researcher at <b class="org"><img src="images/logos/sea.png" alt="" aria-hidden="true">Sea Group</b>, <b class="org"><img src="images/logos/shopee.png" alt="" aria-hidden="true">Shopee LLM Team</b>. I received my Ph.D. in Computer Science from <b class="org"><img src="images/logos/nankai.png" alt="" aria-hidden="true">Nankai University</b>, jointly trained with <b class="org"><img src="images/logos/ntu.png" alt="" aria-hidden="true">Nanyang Technological University</b>, Singapore, as a member of the Nankai-Baidu Joint Lab (NBJL).
-        I was previously a research intern at <b class="org"><img src="images/logos/microsoft.png" alt="" aria-hidden="true">Microsoft Research Asia</b>, working on time-series LLMs.
+        I am an LLM Researcher at <b class="org"><img src="images/logos/sea.png" width="16" height="16" alt="" aria-hidden="true">Sea Group</b>, <b class="org"><img src="images/logos/shopee.png" width="16" height="16" alt="" aria-hidden="true">Shopee LLM Team</b>. I received my Ph.D. in Computer Science from <b class="org"><img src="images/logos/nankai.png" width="16" height="16" alt="" aria-hidden="true">Nankai University</b>, jointly trained with <b class="org"><img src="images/logos/ntu.png" width="16" height="16" alt="" aria-hidden="true">Nanyang Technological University</b>, Singapore, as a member of the Nankai-Baidu Joint Lab (NBJL).
+        I was previously a research intern at <b class="org"><img src="images/logos/microsoft.png" width="16" height="16" alt="" aria-hidden="true">Microsoft Research Asia</b>, working on time-series LLMs.
         My research interests include <b>Code LLMs &amp; Agents</b><span class="works"> (<a href="https://arxiv.org/abs/2601.13559" target="_blank" rel="noopener">AgentGC</a>, <a href="https://arxiv.org/abs/2601.13546" target="_blank" rel="noopener">ChatAD</a>, et al.)</span>, <b>AI for Data Compression</b><span class="works"> (<a href="https://dl.acm.org/doi/10.1145/3711896.3737083" target="_blank" rel="noopener">PMKLC</a>, <a href="https://dl.acm.org/doi/10.1145/3696410.3714655" target="_blank" rel="noopener">MSDZip</a>, <a href="https://ojs.aaai.org/index.php/AAAI/article/view/33371" target="_blank" rel="noopener">DeepGeCo</a>, et al.)</span>, and <b>High-Performance Computing</b><span class="works"> (<a href="https://doi.org/10.1093/bioinformatics/btae323" target="_blank" rel="noopener">PQSDC</a>, <a href="https://www.joconline.com.cn/zh/article/doi/10.11959/j.issn.1000-436x.2023009/" target="_blank" rel="noopener">CGPU-F3SR</a>, et al.)</span>,
-        with 30 publications at venues including KDD, AAAI, WWW, ACL, CVPR and <i>Bioinformatics</i>.
+        with publications at venues including KDD, AAAI, WWW, ACL, CVPR and <i>Bioinformatics</i>.
         Most of my tools are open-sourced on <a href="https://github.com/fahaihi" target="_blank" rel="noopener">GitHub</a>. Please feel free to reach out if you are interested in my research.
       </p>
       <p class="bio i-zh">
-        我是 <b class="org"><img src="images/logos/sea.png" alt="" aria-hidden="true">Sea 集团</b> <b class="org"><img src="images/logos/shopee.png" alt="" aria-hidden="true">Shopee LLM 团队</b> 的大模型研究员。博士毕业于<b class="org"><img src="images/logos/nankai.png" alt="" aria-hidden="true">南开大学</b>计算机科学专业，期间在新加坡<b class="org"><img src="images/logos/ntu.png" alt="" aria-hidden="true">南洋理工大学</b>联合培养，是南开-百度联合实验室（NBJL）成员。此前曾在<b class="org"><img src="images/logos/microsoft.png" alt="" aria-hidden="true">微软亚洲研究院</b>实习，从事时间序列大模型研究。我的研究方向包括 <b>Code LLM 与智能体</b><span class="works">（<a href="https://arxiv.org/abs/2601.13559" target="_blank" rel="noopener">AgentGC</a>、<a href="https://arxiv.org/abs/2601.13546" target="_blank" rel="noopener">ChatAD</a> 等）</span>、<b>AI 数据压缩</b><span class="works">（<a href="https://dl.acm.org/doi/10.1145/3711896.3737083" target="_blank" rel="noopener">PMKLC</a>、<a href="https://dl.acm.org/doi/10.1145/3696410.3714655" target="_blank" rel="noopener">MSDZip</a>、<a href="https://ojs.aaai.org/index.php/AAAI/article/view/33371" target="_blank" rel="noopener">DeepGeCo</a> 等）</span>和<b>高性能计算</b><span class="works">（<a href="https://doi.org/10.1093/bioinformatics/btae323" target="_blank" rel="noopener">PQSDC</a>、<a href="https://www.joconline.com.cn/zh/article/doi/10.11959/j.issn.1000-436x.2023009/" target="_blank" rel="noopener">CGPU-F3SR</a> 等）</span>，已在 KDD、AAAI、WWW、ACL、CVPR 和 <i>Bioinformatics</i> 等会议与期刊发表论文 30 篇。我的大部分工具已在 <a href="https://github.com/fahaihi" target="_blank" rel="noopener">GitHub</a> 开源，欢迎对我的研究感兴趣的朋友联系交流。
+        我是 <b class="org"><img src="images/logos/sea.png" width="16" height="16" alt="" aria-hidden="true">Sea 集团</b> <b class="org"><img src="images/logos/shopee.png" width="16" height="16" alt="" aria-hidden="true">Shopee LLM 团队</b> 的大模型研究员。博士毕业于<b class="org"><img src="images/logos/nankai.png" width="16" height="16" alt="" aria-hidden="true">南开大学</b>计算机科学专业，期间在新加坡<b class="org"><img src="images/logos/ntu.png" width="16" height="16" alt="" aria-hidden="true">南洋理工大学</b>联合培养，是南开-百度联合实验室（NBJL）成员。此前曾在<b class="org"><img src="images/logos/microsoft.png" width="16" height="16" alt="" aria-hidden="true">微软亚洲研究院</b>实习，从事时间序列大模型研究。我的研究方向包括 <b>Code LLM 与智能体</b><span class="works">（<a href="https://arxiv.org/abs/2601.13559" target="_blank" rel="noopener">AgentGC</a>、<a href="https://arxiv.org/abs/2601.13546" target="_blank" rel="noopener">ChatAD</a> 等）</span>、<b>AI 数据压缩</b><span class="works">（<a href="https://dl.acm.org/doi/10.1145/3711896.3737083" target="_blank" rel="noopener">PMKLC</a>、<a href="https://dl.acm.org/doi/10.1145/3696410.3714655" target="_blank" rel="noopener">MSDZip</a>、<a href="https://ojs.aaai.org/index.php/AAAI/article/view/33371" target="_blank" rel="noopener">DeepGeCo</a> 等）</span>和<b>高性能计算</b><span class="works">（<a href="https://doi.org/10.1093/bioinformatics/btae323" target="_blank" rel="noopener">PQSDC</a>、<a href="https://www.joconline.com.cn/zh/article/doi/10.11959/j.issn.1000-436x.2023009/" target="_blank" rel="noopener">CGPU-F3SR</a> 等）</span>，已在 KDD、AAAI、WWW、ACL、CVPR 和 <i>Bioinformatics</i> 等会议与期刊发表论文。我的大部分工具已在 <a href="https://github.com/fahaihi" target="_blank" rel="noopener">GitHub</a> 开源，欢迎对我的研究感兴趣的朋友联系交流。
       </p>
     </section>
 
@@ -239,7 +276,7 @@
       <div class="news-scroll" id="news-scroll">
       <ul class="news">
         <li><time>2026.11</time><span class="i-en">🎉 SeGen (neural lossless genomic compression with sensitive-region protection) is accepted by <i>Big Data Mining and Analytics</i>.</span><span class="i-zh">🎉 SeGen（支持敏感区域保护的神经无损基因组压缩）被 <i>Big Data Mining and Analytics</i> 录用。</span></li>
-        <li><time>2026.11</time><span class="i-en">🎤 Invited talk at Asian Transplantation Week (ATW) 2026, Busan, Korea.</span><span class="i-zh">🎤 受邀在 2026 亚洲移植周（ATW，韩国釜山）作特邀报告。</span><span class="soon" data-until="2026-11-15"><span class="i-en">Upcoming</span><span class="i-zh">即将进行</span></span></li>
+        <li><time>2026.11</time><span class="i-en">🎤 Invited talk at <a href="https://www.atweek.org/program/handler/lecture_pdf.php?lec_num=TSS7-S3" target="_blank" rel="noopener">Asian Transplantation Week (ATW) 2026</a>, Busan, Korea.</span><span class="i-zh">🎤 受邀在 <a href="https://www.atweek.org/program/handler/lecture_pdf.php?lec_num=TSS7-S3" target="_blank" rel="noopener">2026 亚洲移植周（ATW，韩国釜山）</a>作特邀报告。</span><span class="soon" data-until="2026-11-15"><span class="i-en">Upcoming</span><span class="i-zh">即将进行</span></span></li>
         <li><time>2026.07</time><span class="i-en">💼 Joined Sea Group as an LLM Researcher in the Shopee LLM Team, Beijing.</span><span class="i-zh">💼 加入 Sea 集团 Shopee LLM 团队（北京），任大模型研究员。</span></li>
         <li><time>2026.05</time><span class="i-en">🎉 Two papers are accepted by ACL 2026 (including 1 Oral).</span><span class="i-zh">🎉 两篇论文被 ACL 2026 录用（其中 1 篇 Oral）。</span></li>
         <li><time>2026.02</time><span class="i-en">🎉 One paper is accepted by CVPR 2026.</span><span class="i-zh">🎉 一篇论文被 CVPR 2026 录用。</span></li>
@@ -267,9 +304,8 @@
       <!-- data-tags: "first" = first / co-first / corresponding author; "ccfa" + "q1" (SCI-Q1 journal) + "techreport" make up the default Selected view, "pin" goes to its top; other tags match the chips above -->
       <ul class="papers" id="papers">
 
-
         <li class="paper has-thumb" data-tags="techreport">
-          <a class="p-thumb" href="images/papers/opdarena.webp" aria-label="View framework figure"><img src="images/papers/thumb/opdarena.webp" alt="Framework figure" loading="lazy"></a>
+          <a class="p-thumb" href="images/papers/opdarena.webp" aria-label="View framework figure"><img src="images/papers/thumb/opdarena.webp" width="640" height="400" alt="Framework figure" loading="lazy" decoding="async"></a>
           <div class="p-body">
           <div class="p-title">OPDArena: Understanding Learning and Forgetting in On-Policy Distillation</div>
           <div class="p-authors">Yuanze Xu, Tianzhu Ye, <b>Hui Sun</b>, Wenhui Wang, Li Dong, Furu Wei</div>
@@ -281,7 +317,7 @@
         </li>
 
         <li class="paper has-thumb" data-tags="techreport">
-          <a class="p-thumb" href="images/papers/reats.webp" aria-label="View framework figure"><img src="images/papers/thumb/reats.webp" alt="Framework figure" loading="lazy"></a>
+          <a class="p-thumb" href="images/papers/reats.webp" aria-label="View framework figure"><img src="images/papers/thumb/reats.webp" width="640" height="400" alt="Framework figure" loading="lazy" decoding="async"></a>
           <div class="p-body">
           <div class="p-title">REATS: LLM Reasoning-based Ensemble Learning for Adaptive Time Series Forecasting</div>
           <div class="p-authors">Xu Zhang, Chang Xu, <b>Hui Sun</b>, Nan Ma, Zijian Zhang, Peng Wang, Wei Wang, Li Zhao</div>
@@ -289,6 +325,15 @@
             <div class="p-venue"><span class="vchip" title="arXiv preprint 2608.10149">arXiv 2026</span><span class="badge a">Tech Report</span></div>
             <div class="p-links"><a href="https://arxiv.org/abs/2608.10149" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="i-en">Paper</span><span class="i-zh">论文</span></a></div>
           </div>
+          </div>
+        </li>
+
+        <li class="paper" data-tags="first,compression">
+          <div class="p-title">Benchmarking Traditional and Learning-Based Reference-Free Compressors for Long-Read Sequencing Data</div>
+          <div class="p-authors">Huidong Ma<sup>†</sup>, <b>Hui Sun</b><sup>†</sup>, Xinyan Shi, Cheng Zhong, Xiaoguang Liu<sup>*</sup>, Gang Wang<sup>*</sup></div>
+          <div class="p-foot">
+            <div class="p-venue"><span class="vchip" title="arXiv preprint 2611.23794">arXiv 2026</span></div>
+            <div class="p-links"><a href="https://arxiv.org/abs/2611.23794" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="i-en">Paper</span><span class="i-zh">论文</span></a><a href="https://github.com/huidong-ma/LRCBench" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.56 9.56 0 0 1 12 6.84c.85 0 1.71.11 2.5.34 1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.86v2.75c0 .27.18.58.69.48A10 10 0 0 0 22 12c0-5.52-4.48-10-10-10z"/></svg><span class="i-en">Code</span><span class="i-zh">代码</span></a></div>
           </div>
         </li>
 
@@ -302,7 +347,7 @@
         </li>
 
         <li class="paper has-thumb" data-tags="first,techreport">
-          <a class="p-thumb" href="images/papers/chatad.webp" aria-label="View framework figure"><img src="images/papers/thumb/chatad.webp" alt="Framework figure" loading="lazy"></a>
+          <a class="p-thumb" href="images/papers/chatad.webp" aria-label="View framework figure"><img src="images/papers/thumb/chatad.webp" width="640" height="400" alt="Framework figure" loading="lazy" decoding="async"></a>
           <div class="p-body">
           <div class="p-title">ChatAD: Reasoning-Enhanced Time-Series Anomaly Detection with Multi-Turn Instruction Evolution</div>
           <div class="p-authors"><b>Hui Sun</b><sup>*</sup>, Chang Xu<sup>†</sup>, Haonan Xie, Hao Li, Yuhao Huang, Chuheng Zhang, Ming Jin, Xiaoguang Liu, Gang Wang, Jiang Bian</div>
@@ -314,7 +359,7 @@
         </li>
 
         <li class="paper has-thumb" data-tags="first,ccfa,llm">
-          <a class="p-thumb" href="images/papers/agentgc.webp" aria-label="View framework figure"><img src="images/papers/thumb/agentgc.webp" alt="Framework figure" loading="lazy"></a>
+          <a class="p-thumb" href="images/papers/agentgc.webp" aria-label="View framework figure"><img src="images/papers/thumb/agentgc.webp" width="640" height="400" alt="Framework figure" loading="lazy" decoding="async"></a>
           <div class="p-body">
           <div class="p-title">AgentGC: Evolutionary Learning-based Lossless Compression for Genomics Data with LLM-driven Multiple Agent</div>
           <div class="p-authors"><b>Hui Sun</b><sup>†</sup>, Yanfeng Ding<sup>†</sup>, Huidong Ma, Chang Xu, Keyan Jin, Lizheng Zu, Cheng Zhong, Xiaoguang Liu<sup>*</sup>, Gang Wang<sup>*</sup>, Wentong Cai</div>
@@ -326,7 +371,7 @@
         </li>
 
         <li class="paper has-thumb" data-tags="ccfa,compression">
-          <a class="p-thumb" href="images/papers/fade.webp" aria-label="View framework figure"><img src="images/papers/thumb/fade.webp" alt="Framework figure" loading="lazy"></a>
+          <a class="p-thumb" href="images/papers/fade.webp" aria-label="View framework figure"><img src="images/papers/thumb/fade.webp" width="640" height="400" alt="Framework figure" loading="lazy" decoding="async"></a>
           <div class="p-body">
           <div class="p-title">Efficient Learned Data Compression via Dual-Stream Feature Decoupling</div>
           <div class="p-authors">Huidong Ma, Xinyan Shi, <b>Hui Sun</b>, Xiaofei Yue, Xiaoguang Liu<sup>*</sup>, Gang Wang<sup>*</sup>, Wentong Cai</div>
@@ -338,7 +383,7 @@
         </li>
 
         <li class="paper has-thumb" data-tags="first,ccfa,compression">
-          <a class="p-thumb" href="images/papers/saaf.webp" aria-label="View framework figure"><img src="images/papers/thumb/saaf.webp" alt="Framework figure" loading="lazy"></a>
+          <a class="p-thumb" href="images/papers/saaf.webp" aria-label="View framework figure"><img src="images/papers/thumb/saaf.webp" width="640" height="400" alt="Framework figure" loading="lazy" decoding="async"></a>
           <div class="p-body">
           <div class="p-title">Learned Image Compression via Sparse Attention and Adaptive Frequency</div>
           <div class="p-authors">Huidong Ma, Xinyan Shi, <b>Hui Sun</b><sup>*</sup>, Xiaofei Yue, Xiaoguang Liu<sup>*</sup>, Gang Wang<sup>*</sup>, Wentong Cai</div>
@@ -377,7 +422,7 @@
         </li>
 
         <li class="paper has-thumb" data-tags="first,q1,compression">
-          <a class="p-thumb" href="images/papers/segen.webp" aria-label="View framework figure"><img src="images/papers/thumb/segen.webp" alt="Framework figure" loading="lazy"></a>
+          <a class="p-thumb" href="images/papers/segen.webp" aria-label="View framework figure"><img src="images/papers/thumb/segen.webp" width="640" height="400" alt="Framework figure" loading="lazy" decoding="async"></a>
           <div class="p-body">
           <div class="p-title">Neural Lossless Genomic Compression with Sensitive-Region Protection</div>
           <div class="p-authors">Huidong Ma, <b>Hui Sun</b><sup>*</sup>, Haonan Xie, Meng Yan, Chang Xu, Cheng Zhong, Gang Wang<sup>*</sup>, Xiaoguang Liu<sup>*</sup>, Wentong Cai</div>
@@ -389,7 +434,7 @@
         </li>
 
         <li class="paper has-thumb" data-tags="first,ccfa,compression">
-          <a class="p-thumb" href="images/papers/pmklc.webp" aria-label="View framework figure"><img src="images/papers/thumb/pmklc.webp" alt="Framework figure" loading="lazy"></a>
+          <a class="p-thumb" href="images/papers/pmklc.webp" aria-label="View framework figure"><img src="images/papers/thumb/pmklc.webp" width="640" height="400" alt="Framework figure" loading="lazy" decoding="async"></a>
           <div class="p-body">
           <div class="p-title">PMKLC: Parallel Multi-Knowledge Learning-based Lossless Compression for Large-Scale Genomics Database</div>
           <div class="p-authors"><b>Hui Sun</b>, Yanfeng Ding, Liping Yi, Huidong Ma, Gang Wang<sup>*</sup>, Xiaoguang Liu<sup>*</sup>, Cheng Zhong, Wentong Cai</div>
@@ -401,7 +446,7 @@
         </li>
 
         <li class="paper has-thumb" data-tags="first,ccfa,compression">
-          <a class="p-thumb" href="images/papers/deepgeco.webp" aria-label="View framework figure"><img src="images/papers/thumb/deepgeco.webp" alt="Framework figure" loading="lazy"></a>
+          <a class="p-thumb" href="images/papers/deepgeco.webp" aria-label="View framework figure"><img src="images/papers/thumb/deepgeco.webp" width="640" height="400" alt="Framework figure" loading="lazy" decoding="async"></a>
           <div class="p-body">
           <div class="p-title">Genomics Data Lossless Compression with (s,k)-mer Encoding and Deep Neural Networks</div>
           <div class="p-authors"><b>Hui Sun</b><sup>†</sup>, Liping Yi<sup>†</sup>, Huidong Ma, Yongxia Sun, Yingfeng Zheng, Wenwen Cui, Meng Yan, Gang Wang<sup>*</sup>, Xiaoguang Liu<sup>*</sup></div>
@@ -413,7 +458,7 @@
         </li>
 
         <li class="paper has-thumb" data-tags="first,ccfa,compression">
-          <a class="p-thumb" href="images/papers/msdzip.webp" aria-label="View framework figure"><img src="images/papers/thumb/msdzip.webp" alt="Framework figure" loading="lazy"></a>
+          <a class="p-thumb" href="images/papers/msdzip.webp" aria-label="View framework figure"><img src="images/papers/thumb/msdzip.webp" width="640" height="400" alt="Framework figure" loading="lazy" decoding="async"></a>
           <div class="p-body">
           <div class="p-title">MSDZip: Universal Lossless Compression for Multi-source Data via Stepwise-parallel and Learning-based Prediction</div>
           <div class="p-authors">Huidong Ma<sup>†</sup>, <b>Hui Sun</b><sup>†</sup>, Liping Yi, Yanfeng Ding, Xiaoguang Liu<sup>*</sup>, Gang Wang<sup>*</sup></div>
@@ -443,7 +488,7 @@
         </li>
 
         <li class="paper has-thumb" data-tags="first,ccfa,compression">
-          <a class="p-thumb" href="images/papers/pqsdc.webp" aria-label="View framework figure"><img src="images/papers/thumb/pqsdc.webp" alt="Framework figure" loading="lazy"></a>
+          <a class="p-thumb" href="images/papers/pqsdc.webp" aria-label="View framework figure"><img src="images/papers/thumb/pqsdc.webp" width="640" height="400" alt="Framework figure" loading="lazy" decoding="async"></a>
           <div class="p-body">
           <div class="p-title">PQSDC: A Parallel Lossless Compressor for Quality Scores Data via Sequences Partition and Run-Length Prediction Mapping</div>
           <div class="p-authors"><b>Hui Sun</b>, Yingfeng Zheng, Haonan Xie, Huidong Ma, Cheng Zhong, Meng Yan<sup>*</sup>, Xiaoguang Liu, Gang Wang</div>
@@ -481,7 +526,7 @@
         </li>
 
         <li class="paper has-thumb" data-tags="first,ccfa,hpc">
-          <a class="p-thumb" href="images/papers/txxb.webp" aria-label="View framework figure"><img src="images/papers/thumb/txxb.webp" alt="Framework figure" loading="lazy"></a>
+          <a class="p-thumb" href="images/papers/txxb.webp" aria-label="View framework figure"><img src="images/papers/thumb/txxb.webp" width="640" height="400" alt="Framework figure" loading="lazy" decoding="async"></a>
           <div class="p-body">
           <div class="p-title">高错误率长序列基因组数据敏感序列识别并行算法</div>
           <div class="p-authors">钟诚, <b>孙辉</b><sup>*</sup></div>
@@ -585,7 +630,7 @@
     <section id="talks">
       <h2><span class="i-en">Invited Talks</span><span class="i-zh">特邀报告</span></h2>
       <div class="talk">
-        <div class="talk-t">The Next Era of Medicine: AI-Driven Transformation</div>
+        <div class="talk-t"><a href="https://www.atweek.org/program/handler/lecture_pdf.php?lec_num=TSS7-S3" target="_blank" rel="noopener">The Next Era of Medicine: AI-Driven Transformation</a></div>
         <div class="talk-m">
           <span class="i-en">Invited Speaker · Asian Transplantation Week (ATW) 2026 &amp; Transplantation Science Symposium (TSS) in Asia 2026<br>
           TSS Concurrent Symposium 7 (Kidney) — Foundation Models and Clinical Intelligence in Transplantation<br>
@@ -651,7 +696,7 @@
     </section>
 
     <footer><span class="i-en">© 2026 Sun Hui · Last updated Nov 2026</span><span class="i-zh">© 2026 孙辉 · 最后更新于 2026 年 11 月</span></footer>
-  <div class="lightbox" id="lightbox" hidden><img alt="Framework figure"></div>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Framework figure" hidden><button class="lb-close" type="button" aria-label="Close">&times;</button><img alt="Framework figure"></div>
   </main>
 </div>
 
@@ -702,7 +747,7 @@
     c.addEventListener('click',function(){
       topic=c.dataset.topic;apply();
       list.classList.remove('fade');void list.offsetWidth;list.classList.add('fade');
-      var f=document.getElementById('filters');if(f.getBoundingClientRect().top<60)f.scrollIntoView({behavior:'smooth',block:'start'});
+      var f=document.getElementById('filters');if(f.getBoundingClientRect().top<60)f.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
     });
   });
   // News: show the latest 6 items, scroll for the rest
@@ -734,12 +779,21 @@
   }
   document.getElementById('lang-btn').addEventListener('click',function(){setLang(document.documentElement.dataset.lang==='zh'?'en':'zh')});
   if(document.documentElement.dataset.lang==='zh')document.title=titles.zh;
-  var lb=document.getElementById('lightbox');
+  var lb=document.getElementById('lightbox'),lbClose=lb.querySelector('.lb-close'),lbFrom=null;
+  function closeLb(){if(lb.hidden)return;lb.hidden=true;if(lbFrom)lbFrom.focus()}
   document.querySelectorAll('.p-thumb').forEach(function(a){a.addEventListener('click',function(e){
-    e.preventDefault(); lb.querySelector('img').src=a.getAttribute('href'); lb.hidden=false;
+    e.preventDefault(); lbFrom=a; lb.querySelector('img').src=a.getAttribute('href'); lb.hidden=false; lbClose.focus();
   })});
-  lb.addEventListener('click',function(){lb.hidden=true});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.hidden=true});
+  lb.addEventListener('click',closeLb);
+  document.addEventListener('keydown',function(e){
+    if(lb.hidden)return;
+    if(e.key==='Escape')closeLb();
+    else if(e.key==='Tab'){e.preventDefault();lbClose.focus()}
+  });
+  // Mobile nav: fade the right edge while more items are off-screen
+  var nav=document.querySelector('.topnav nav');
+  function navMore(){nav.classList.toggle('more',nav.scrollLeft+nav.clientWidth<nav.scrollWidth-4)}
+  nav.addEventListener('scroll',navMore,{passive:true});window.addEventListener('resize',navMore);navMore();
   apply();
 })();
 </script>
